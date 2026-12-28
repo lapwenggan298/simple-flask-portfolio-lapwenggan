@@ -20,6 +20,17 @@ Hopefully, I will learn and implement a simple frontend like Vue to this project
 
 Please refer to the [requirements.txt](./requirements.txt 'Requirements for the project.') for the installed modules/libraries.
 
+### How to run or test
+
+Assuming you have already cloned or copied the files from the repository (If not, please do that first.):
+
+1. Set up .env variables
+2. In the command line or shell, run or type:
+
+```bash
+flask --app appName run --debug
+```
+
 ## Main Feature(s)
 
 1. Main User Log-In
