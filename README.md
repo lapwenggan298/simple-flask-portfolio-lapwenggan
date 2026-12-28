@@ -42,7 +42,7 @@ Hopefully will be implemented.
 
 1. Blog or Journal Posting
 2. Ability to Upload Images
-    - This will be via thee Pillow library
+    - This will be via the Pillow library
 
 ## License
 
