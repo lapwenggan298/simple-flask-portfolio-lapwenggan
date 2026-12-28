@@ -1,0 +1,12 @@
+.env
+*/**/*.pyc
+*.pyc
+*.sqlite3
+
+__pycache__/
+
+instance/
+
+dist/
+build/
+*.egg-info/
