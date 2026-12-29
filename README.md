@@ -24,7 +24,7 @@ Please refer to the [requirements.txt](./requirements.txt 'Requirements for the 
 
 Assuming you have already cloned or copied the files from the repository (If not, please do that first.):
 
-1. Set up .env variables
+1. Set up .env variables, you may refer to the ***.env.example*** for how to set them up or what values they should have.
 2. In the command line or shell, run or type:
 
 ```bash

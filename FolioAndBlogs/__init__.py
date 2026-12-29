@@ -30,12 +30,15 @@ def create_app(test_config=None):
     else:
         app.config.from_mapping(test_config)
 
+    from . import db
+    db.init_app(app)
+
     # Set up white noise in app middleware/wsgi
     if os.getenv('FLASK_ENV') == 'production':
-        from whitenoise import Whitenoise
-        static_dir = os.path.join(app.root_path, 'media')
-        # max_age value from stackOverflow and Qwen.
-        app.wsgi_app = Whitenoise(app.wsgi_app, root = static_dir, max_age = 31536000)
+        from whitenoise import WhiteNoise
+        static_dir = os.path.join(app.root_path, 'static')
+        # max_age value from stackOverflow and Gemini.
+        app.wsgi_app = WhiteNoise(app.wsgi_app, root = static_dir, max_age = 2592000, prefix = 'static/',)
 
 
     return app
